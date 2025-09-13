@@ -1,3 +1,3 @@
+Utility for generating a text representation of a directory structure.
 
-
-<img width="900" alt="TreeDoc" src="https://github.com/C4J/TreeDoc/assets/20553038/c64fc8e0-3adc-4387-9940-2dbdf37b7737">
+<img width="900" height="750" alt="TreeDoc1" src="https://github.com/user-attachments/assets/9f2556fb-d8ad-46c9-ae8b-e2dfb3538295" />
